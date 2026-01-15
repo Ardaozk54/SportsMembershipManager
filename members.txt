@@ -1,0 +1,5 @@
+Football 101 AliVeli MehmetKoc Football Galatasaray
+Basketball 102 AyseDemir SerapKoc Basketball
+Tennis 103 FatmaYilmaz CanKoc Tennis true
+EliteFootball 104 AhmetKaya MuratKoc Football Fenerbahce true
+Football 105 ZeynepOz EmreKoc Football Besiktas
